@@ -1,0 +1,22 @@
+node_modules/
+dist/
+*.tgz
+.DS_Store
+*.log
+
+# Agent / AI coding tool local configs (do not publish)
+.pi/
+.claude/
+.cursor/
+.codex/
+.continue/
+.windsurf/
+.agents/
+.scratch/
+.aider*
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.github/copilot-instructions.md
+.github/instructions/
+copilot-instructions.md
